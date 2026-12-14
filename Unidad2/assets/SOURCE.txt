@@ -1,0 +1,3 @@
+Icon downloaded from https://www.python.org/static/favicon.ico
+Python logo belongs to the Python Software Foundation. Used for this educational Python project.
+app.png is a resized version for Tkinter.
